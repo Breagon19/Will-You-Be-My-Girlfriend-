@@ -1,0 +1,89 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f9e3e3;
+    font-family: 'Arial', sans-serif;
+    flex-direction: column;
+  }
+  
+  .container {
+    text-align: center;
+  }
+  
+  h1 {
+    font-size: 2.5em;
+    color: #d32f2f;
+  }
+  
+  .buttons {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+  }
+
+  /* ===== YES BUTTON ===== */
+  .yes-button {
+      font-size: 1.5em;
+      padding: 14px 28px;
+      background: linear-gradient(135deg, #4caf50, #8bc34a);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+
+      box-shadow: 0 8px 18px rgba(76, 175, 80, 0.35);
+      transition: 
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+  }
+
+  /* hover YES */
+  .yes-button:hover {
+      transform: translateY(-6px) scale(1.08);
+      box-shadow: 0 14px 28px rgba(76, 175, 80, 0.5);
+  }
+
+  /* klik YES */
+  .yes-button:active {
+      transform: translateY(-2px) scale(0.98);
+      box-shadow: 0 6px 14px rgba(76, 175, 80, 0.3);
+  }
+
+  /* ===== NO BUTTON ===== */
+  .no-button {
+      font-size: 1.5em;
+      padding: 14px 28px;
+      background: linear-gradient(135deg, #f44336, #ff7961);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+
+      box-shadow: 0 8px 18px rgba(244, 67, 54, 0.35);
+      transition: 
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+  }
+
+  /* hover NO → geser menjauh */
+  .no-button:hover {
+      transform: translateX(12px) rotate(-2deg);
+      box-shadow: 0 14px 28px rgba(244, 67, 54, 0.45);
+  }
+
+  /* klik NO */
+  .no-button:active {
+      transform: scale(0.95);
+  }
+
+  
+  .gif_container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+  }
