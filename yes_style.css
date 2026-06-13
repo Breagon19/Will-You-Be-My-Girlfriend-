@@ -1,0 +1,56 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f9e3e3;
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+.header_text {
+    font-size: 3em;
+    color: #d32f2f;
+}
+
+.gif_container img {
+    width: 100%; 
+    max-width: 500px; 
+    height: auto; 
+}
+
+.action_btn {
+    margin-top: 20px;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+    color: white;
+
+    box-shadow: 0 8px 20px rgba(255, 95, 109, 0.35);
+
+    transition: 
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background 0.25s ease;
+    }
+
+    /* Saat cursor menyentuh */
+    .action_btn:hover {
+        transform: translateY(-6px) scale(1.05);
+        box-shadow: 0 14px 30px rgba(255, 95, 109, 0.45);
+    }
+
+    /* Saat diklik */
+    .action_btn:active {
+        transform: translateY(-2px) scale(0.98);
+        box-shadow: 0 6px 14px rgba(255, 95, 109, 0.3);
+    }
